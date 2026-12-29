@@ -1,4 +1,4 @@
-# 私について - About me
+# HI there
 
 こんにちは、hinaです。  
 Pythonでいろいろ作っています。
